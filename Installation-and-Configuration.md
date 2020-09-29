@@ -23,3 +23,10 @@ After providing the necessary information aterm will attempt to reach the ASHIRT
 ![aterm configured](../wiki/images/aterm-configured.png)
 
 At this point you're ready to go! aterm will drop to your chosen shell and will begin recording your session. When you're ready to exit simply type `exit` or exit use some other way to exit your shell that will not terminate aterm to be brought back to the aterm menus where you can save the recording, upload, or discard it.
+
+## Debugging
+
+If you are unable to communicate with the ASHIRT server you can use the `Test Connection` option in the menu to get more detailed information about what is failing.
+* Check your api url to ensure you are using the correct protocol, host, and port.
+* Ensure that your access and secret keys is correct
+* Ensure you can communicate with the api url using another program
