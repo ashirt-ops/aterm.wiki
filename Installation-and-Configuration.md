@@ -22,4 +22,4 @@ After providing the necessary information aterm will attempt to reach the ASHIRT
 
 ![aterm configured](../wiki/images/aterm-configured.png)
 
-At this point you're ready to go!
+At this point you're ready to go! aterm will drop to your chosen shell and will begin recording your session. When you're ready to exit simply type `exit` or exit use some other way to exit your shell that will not terminate aterm to be brought back to the aterm menus where you can save the recording, upload, or discard it.
