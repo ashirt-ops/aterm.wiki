@@ -13,3 +13,7 @@ You'll see a `Create new API Key` button. Click this button to generate a new AP
 ![New API Key](../wiki/images/new-api-key.png)
 
 ## 3. Configuring aterm
+
+aterm will automatically detect existing ashirt configurations and attempt to populate common values, such as api keys and the host, from that file. If you have not yet installed the ashirt client you can walk through the first run configuration menus to enter in all the necessary values. Start by executing aterm from your shell with the `aterm`. This should start the program if you have install the program into a location that is in your path. aterm will tell you the version that you are running and whether there are any updates available then walk you through the configuration process.
+
+![aterm configuration](../wiki/images/aterm-config.png)
