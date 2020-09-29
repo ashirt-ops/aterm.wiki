@@ -6,7 +6,7 @@ You can find official releases for MacOS and Linux available in the releases sec
 
 Authentication to the ASHIRT server is managed via API keys that you can generate when logged into the web interface. Once you login use the dropdown menu in the top right to select `Account Settings` and navigate to the `API Keys` tab in the left rail.
 
-![API Keys](/wiki/images/api-keys.png)
+![API Keys](/../wiki/images/api-keys.png)
 
 You'll see a `Create new API Key` button. Click this button to generate a new API key. A modal will pop up with your access key and secret key pair. Don't close this modal without saving the secret key somewhere because you won't be able to see it again.
 
