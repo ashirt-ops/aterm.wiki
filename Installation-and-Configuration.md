@@ -10,4 +10,6 @@ Authentication to the ASHIRT server is managed via API keys that you can generat
 
 You'll see a `Create new API Key` button. Click this button to generate a new API key. A modal will pop up with your access key and secret key pair. Don't close this modal without saving the secret key somewhere because you won't be able to see it again.
 
+![New API Key](../wiki/images/new-api-key.png)
+
 ## 3. Configuring aterm
